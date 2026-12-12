@@ -12,8 +12,8 @@
   },
   "card": {
     "defaultTitle": "توقع الطاقة الشمسية",
-    "placeholder": "No forecast entities configured.",
-    "placeholderAction": "Open the card editor to get started.",
+    "placeholder": "لم تُضبط أي كيانات لتوقعات الطاقة الشمسية.",
+    "placeholderAction": "افتح محرر البطاقة لضبطها.",
     "twoDayNote": "2-day forecast available",
     "labels": {
       "live": "مباشر:",
